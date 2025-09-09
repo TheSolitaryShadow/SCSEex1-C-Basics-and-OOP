@@ -1,0 +1,14 @@
+D:\program\SCSE\SCSEex1-C-Basics-and-OOP\LibrarySystem\bin\Debug\net9.0\LibrarySystem.exe
+D:\program\SCSE\SCSEex1-C-Basics-and-OOP\LibrarySystem\bin\Debug\net9.0\LibrarySystem.deps.json
+D:\program\SCSE\SCSEex1-C-Basics-and-OOP\LibrarySystem\bin\Debug\net9.0\LibrarySystem.runtimeconfig.json
+D:\program\SCSE\SCSEex1-C-Basics-and-OOP\LibrarySystem\bin\Debug\net9.0\LibrarySystem.dll
+D:\program\SCSE\SCSEex1-C-Basics-and-OOP\LibrarySystem\bin\Debug\net9.0\LibrarySystem.pdb
+D:\program\SCSE\SCSEex1-C-Basics-and-OOP\LibrarySystem\obj\Debug\net9.0\LibrarySystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\program\SCSE\SCSEex1-C-Basics-and-OOP\LibrarySystem\obj\Debug\net9.0\LibrarySystem.AssemblyInfoInputs.cache
+D:\program\SCSE\SCSEex1-C-Basics-and-OOP\LibrarySystem\obj\Debug\net9.0\LibrarySystem.AssemblyInfo.cs
+D:\program\SCSE\SCSEex1-C-Basics-and-OOP\LibrarySystem\obj\Debug\net9.0\LibrarySystem.csproj.CoreCompileInputs.cache
+D:\program\SCSE\SCSEex1-C-Basics-and-OOP\LibrarySystem\obj\Debug\net9.0\LibrarySystem.dll
+D:\program\SCSE\SCSEex1-C-Basics-and-OOP\LibrarySystem\obj\Debug\net9.0\refint\LibrarySystem.dll
+D:\program\SCSE\SCSEex1-C-Basics-and-OOP\LibrarySystem\obj\Debug\net9.0\LibrarySystem.pdb
+D:\program\SCSE\SCSEex1-C-Basics-and-OOP\LibrarySystem\obj\Debug\net9.0\LibrarySystem.genruntimeconfig.cache
+D:\program\SCSE\SCSEex1-C-Basics-and-OOP\LibrarySystem\obj\Debug\net9.0\ref\LibrarySystem.dll
